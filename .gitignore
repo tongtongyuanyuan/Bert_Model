@@ -1,0 +1,10 @@
+# Large model files (too large for GitHub)
+data/bert_pretrain/model.safetensors
+data/bert_pretrain/pytorch_model.bin
+src/saved_dict/
+
+# Python cache
+src/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
